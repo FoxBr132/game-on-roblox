@@ -1,0 +1,32 @@
+newmtl MagazineCartridges1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka MagazineCartridges1_diff.png
+map_Kd MagazineCartridges1_diff.png
+map_d MagazineCartridges1_diff.png
+
+rbx_alphamode overlay
+
+newmtl Magazine1Mtl
+Material Color
+Ka 0.373615 0.368591 0.383775
+Kd 0.373615 0.368591 0.383775
+Ks 0.0322335 0.0318 0.03311 
+
+d 1
+
+Ns 255
+
+map_Ka Magazine1_diff.png
+map_Kd Magazine1_diff.png
+map_d Magazine1_diff.png
+
+rbx_alphamode overlay
+
